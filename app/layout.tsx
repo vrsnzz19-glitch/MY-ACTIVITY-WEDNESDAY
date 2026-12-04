@@ -4,7 +4,7 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Iverson Loquere | Personal Site",
+  title: "Iverson Loquere | Personal Sites",
   description: "A personal site built with Next.js",
 };
 
