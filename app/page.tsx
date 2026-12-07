@@ -8,7 +8,9 @@ export default function Home() {
         Hello, my name is Iverson Loquere
       </h1>
       <p className="mt-4 leading-relaxed text-slate-700">
-        Third-year BSIT student ko sa Domain Course 6 nga naghimo sa akong unang Next.js app gamit ang file-based routing. Karong adlawa gihuman nako ang Lab 1 uban ang shared navigation ug mga pages.
+        I am a third-year BSIT student in Domain Course 6, and I am building
+        my first Next.js app using file-based routing. Today, I completed Lab
+        1 with shared navigation and pages.
       </p>
       <div className="mt-6">
         <Link
